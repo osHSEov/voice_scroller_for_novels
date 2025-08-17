@@ -75,6 +75,7 @@ def main():
 
         elif "stop" in command:
             auto_scrolling = False
+            scroll_speed = 1
             logging.info("Auto-scrolling stopped.")
 
         elif "faster" in command:
